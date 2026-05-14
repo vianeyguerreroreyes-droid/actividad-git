@@ -1,1 +1,2 @@
 primer archivo
+este es un cambio para la Actividad individual-Instalacion y uso de GitHub CLI
